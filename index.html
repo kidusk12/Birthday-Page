@@ -1,0 +1,74 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Surprise 🎉</title>
+    <style>
+      body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: Arial;
+        background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      }
+
+      .box {
+        text-align: center;
+        background: white;
+        padding: 30px;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+      }
+
+      button {
+        padding: 10px 20px;
+        margin: 10px;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        font-size: 16px;
+      }
+
+      .yes {
+        background: #4caf50;
+        color: white;
+      }
+
+      .no {
+        background: #f44336;
+        color: white;
+      }
+
+      #message {
+        margin-top: 20px;
+        font-size: 22px;
+        font-weight: bold;
+        color: #333;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="box">
+      <h2>Do you want a surprise? 🎁</h2>
+
+      <button class="yes" onclick="yes()">Yes</button>
+      <button class="no" onclick="no()">No</button>
+
+      <div id="message"></div>
+    </div>
+
+    <script>
+      function yes() {
+        document.getElementById("message").innerHTML =
+          "🎉 Happy Birthday!!! 🎂 Hope your day is amazing!";
+      }
+
+      function no() {
+        document.getElementById("message").innerHTML =
+          "😌 Okay... but the surprise still says Happy Birthday 🎂";
+      }
+    </script>
+  </body>
+</html>
